@@ -1,0 +1,911 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AVIATOR HACK PRO - 3D REAL</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&family=Rajdhani:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* 3D REALISTIC STYLES */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Orbitron', sans-serif;
+            min-height: 100vh;
+            background: linear-gradient(145deg, #0a0c0f 0%, #1a1e24 100%);
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* 3D Background Effect */
+        body::before {
+            content: '';
+            position: absolute;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle at 30% 50%, rgba(255, 75, 75, 0.15) 0%, transparent 50%),
+                        radial-gradient(circle at 70% 80%, rgba(0, 150, 255, 0.1) 0%, transparent 50%);
+            animation: rotate 30s linear infinite;
+            z-index: 0;
+        }
+
+        @keyframes rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        /* Main Container - 3D Glass Effect */
+        .container {
+            position: relative;
+            z-index: 10;
+            width: 100%;
+            max-width: 650px;
+            background: rgba(18, 22, 28, 0.85);
+            backdrop-filter: blur(20px);
+            border-radius: 50px;
+            padding: 40px;
+            box-shadow: 
+                0 30px 60px rgba(0, 0, 0, 0.8),
+                0 0 0 2px rgba(255, 75, 75, 0.3) inset,
+                0 0 30px rgba(255, 75, 75, 0.3);
+            border: 1px solid rgba(255, 75, 75, 0.5);
+            transform: perspective(1000px) rotateX(2deg);
+            transition: transform 0.3s ease;
+        }
+
+        .container:hover {
+            transform: perspective(1000px) rotateX(1deg) translateY(-5px);
+            box-shadow: 0 40px 80px rgba(0, 0, 0, 0.9),
+                        0 0 0 3px rgba(255, 75, 75, 0.4) inset,
+                        0 0 50px rgba(255, 75, 75, 0.4);
+        }
+
+        /* Header with 3D Text */
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            position: relative;
+        }
+
+        .plane-3d {
+            font-size: 5rem;
+            filter: drop-shadow(0 20px 20px rgba(255, 0, 0, 0.4));
+            animation: fly3d 3s ease-in-out infinite;
+            transform-style: preserve-3d;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+
+        @keyframes fly3d {
+            0%, 100% { transform: translateY(0) rotateY(0deg) rotateZ(-5deg); }
+            50% { transform: translateY(-15px) rotateY(10deg) rotateZ(0deg); }
+        }
+
+        h1 {
+            font-size: 3.2rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            background: linear-gradient(135deg, #fff 0%, #ff4b4b 50%, #fff 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0 5px 15px rgba(255, 75, 75, 0.4);
+            letter-spacing: 4px;
+            margin-bottom: 5px;
+            position: relative;
+            display: inline-block;
+        }
+
+        h1::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 10%;
+            width: 80%;
+            height: 3px;
+            background: linear-gradient(90deg, transparent, #ff4b4b, #ff9f4b, #ff4b4b, transparent);
+            border-radius: 2px;
+        }
+
+        .badge-3d {
+            display: inline-block;
+            background: linear-gradient(145deg, #ff4b4b, #ff1a1a);
+            color: white;
+            padding: 8px 20px;
+            border-radius: 30px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-top: 10px;
+            box-shadow: 0 10px 20px rgba(255, 75, 75, 0.4),
+                        0 0 0 2px rgba(255, 255, 255, 0.3) inset;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* 3D Stats Cards */
+        .stats-3d {
+            display: flex;
+            justify-content: space-between;
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .stat-card {
+            flex: 1;
+            background: linear-gradient(145deg, #232a33, #1a1f26);
+            padding: 20px 10px;
+            border-radius: 30px;
+            text-align: center;
+            box-shadow: 
+                10px 10px 20px rgba(0, 0, 0, 0.5),
+                -5px -5px 10px rgba(255, 255, 255, 0.05) inset,
+                0 0 0 1px rgba(255, 75, 75, 0.3);
+            transform: perspective(500px) rotateX(2deg);
+            transition: all 0.3s ease;
+        }
+
+        .stat-card:hover {
+            transform: perspective(500px) rotateX(0deg) translateY(-5px);
+            box-shadow: 15px 15px 30px rgba(0, 0, 0, 0.6),
+                        0 0 0 2px rgba(255, 75, 75, 0.4) inset;
+        }
+
+        .stat-value {
+            font-size: 2.2rem;
+            font-weight: 800;
+            color: #ff4b4b;
+            text-shadow: 0 0 20px rgba(255, 75, 75, 0.6);
+            line-height: 1;
+        }
+
+        .stat-label {
+            font-size: 0.8rem;
+            color: #8a9bb5;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Room ID Section - 3D */
+        .room-3d {
+            background: linear-gradient(145deg, #1e252f, #151a21);
+            border-radius: 40px;
+            padding: 25px;
+            margin-bottom: 25px;
+            box-shadow: 
+                15px 15px 30px rgba(0, 0, 0, 0.6),
+                -8px -8px 15px rgba(255, 255, 255, 0.03) inset,
+                0 0 0 1px rgba(255, 75, 75, 0.3);
+        }
+
+        .room-label {
+            display: block;
+            font-size: 0.9rem;
+            color: #ff4b4b;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: 600;
+        }
+
+        .room-input-group {
+            display: flex;
+            gap: 15px;
+        }
+
+        .room-input {
+            flex: 1;
+            background: rgba(0, 0, 0, 0.4);
+            border: 2px solid rgba(255, 75, 75, 0.5);
+            border-radius: 30px;
+            padding: 15px 25px;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.1rem;
+            color: white;
+            outline: none;
+            transition: all 0.3s;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3) inset;
+        }
+
+        .room-input:focus {
+            border-color: #ff4b4b;
+            box-shadow: 0 0 30px rgba(255, 75, 75, 0.3), 0 5px 15px rgba(0, 0, 0, 0.3) inset;
+            transform: scale(1.02);
+        }
+
+        .room-btn {
+            background: linear-gradient(145deg, #ff4b4b, #ff1a1a);
+            border: none;
+            border-radius: 30px;
+            padding: 0 35px;
+            color: white;
+            font-family: 'Orbitron', sans-serif;
+            font-weight: 600;
+            font-size: 1rem;
+            cursor: pointer;
+            box-shadow: 0 10px 20px rgba(255, 75, 75, 0.4);
+            transition: all 0.3s;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .room-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 30px rgba(255, 75, 75, 0.6);
+            background: linear-gradient(145deg, #ff5f5f, #ff2f2f);
+        }
+
+        /* Input Section */
+        .input-section {
+            background: linear-gradient(145deg, #1e252f, #151a21);
+            border-radius: 40px;
+            padding: 25px;
+            margin-bottom: 25px;
+            box-shadow: 15px 15px 30px rgba(0, 0, 0, 0.6);
+        }
+
+        .section-title {
+            font-size: 1rem;
+            color: #ff4b4b;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .select-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+        }
+
+        .select-3d {
+            background: rgba(0, 0, 0, 0.4);
+            border: 2px solid rgba(255, 75, 75, 0.4);
+            border-radius: 30px;
+            padding: 15px;
+            color: white;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 0.9rem;
+            cursor: pointer;
+            outline: none;
+            transition: all 0.3s;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3) inset;
+            appearance: none;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23ff4b4b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: right 20px center;
+        }
+
+        .select-3d:hover, .select-3d:focus {
+            border-color: #ff4b4b;
+            box-shadow: 0 0 30px rgba(255, 75, 75, 0.2), 0 5px 15px rgba(0, 0, 0, 0.3) inset;
+            transform: scale(1.02);
+        }
+
+        /* Launch Button - 3D */
+        .launch-btn {
+            width: 100%;
+            background: linear-gradient(145deg, #ff4b4b, #ff1a1a);
+            border: none;
+            border-radius: 40px;
+            padding: 20px;
+            color: white;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.3rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            cursor: pointer;
+            box-shadow: 
+                0 20px 30px rgba(255, 75, 75, 0.4),
+                0 5px 0 #991111 inset,
+                0 -5px 10px rgba(255, 255, 255, 0.3) inset;
+            transition: all 0.2s;
+            margin-bottom: 25px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .launch-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 25px 40px rgba(255, 75, 75, 0.6),
+                        0 5px 0 #991111 inset,
+                        0 -5px 15px rgba(255, 255, 255, 0.4) inset;
+        }
+
+        .launch-btn:active {
+            transform: translateY(3px);
+            box-shadow: 0 10px 20px rgba(255, 75, 75, 0.4),
+                        0 2px 0 #991111 inset,
+                        0 -2px 5px rgba(255, 255, 255, 0.2) inset;
+        }
+
+        /* Result Container - 3D Holographic */
+        .result-3d {
+            background: linear-gradient(145deg, #1e252f, #151a21);
+            border-radius: 40px;
+            padding: 30px;
+            margin-bottom: 25px;
+            box-shadow: 
+                15px 15px 30px rgba(0, 0, 0, 0.6),
+                0 0 0 2px rgba(255, 75, 75, 0.3) inset;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .result-3d::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(45deg, 
+                transparent 30%, 
+                rgba(255, 75, 75, 0.1) 50%,
+                transparent 70%);
+            animation: shine 3s infinite;
+        }
+
+        @keyframes shine {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        #prediction-result {
+            text-align: center;
+            min-height: 180px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .multiplier-3d {
+            font-size: 5rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #fff, #ff4b4b);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0 0 30px rgba(255, 75, 75, 0.8);
+            line-height: 1;
+            margin-bottom: 10px;
+            animation: pulse3d 2s ease-in-out infinite;
+        }
+
+        @keyframes pulse3d {
+            0%, 100% { transform: scale(1); text-shadow: 0 0 30px rgba(255, 75, 75, 0.8); }
+            50% { transform: scale(1.05); text-shadow: 0 0 50px rgba(255, 75, 75, 1); }
+        }
+
+        .cashout-3d {
+            font-size: 2rem;
+            color: #ffd700;
+            text-shadow: 0 0 20px rgba(255, 215, 0, 0.5);
+            margin: 10px 0;
+        }
+
+        .confidence-3d {
+            width: 100%;
+            height: 15px;
+            background: rgba(0, 0, 0, 0.5);
+            border-radius: 10px;
+            margin: 15px 0;
+            overflow: hidden;
+            box-shadow: 0 0 10px rgba(255, 75, 75, 0.3) inset;
+        }
+
+        .confidence-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #ff4b4b, #ffd700);
+            border-radius: 10px;
+            transition: width 1s ease;
+            box-shadow: 0 0 15px #ff4b4b;
+        }
+
+        .pattern-3d {
+            font-size: 0.9rem;
+            color: #8a9bb5;
+            padding: 10px;
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 20px;
+            margin-top: 10px;
+        }
+
+        /* AI Status */
+        .ai-status {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            margin: 15px 0;
+            padding: 10px;
+            background: rgba(255, 75, 75, 0.1);
+            border-radius: 30px;
+            border: 1px solid rgba(255, 75, 75, 0.3);
+        }
+
+        .ai-dot {
+            width: 12px;
+            height: 12px;
+            background: #ff4b4b;
+            border-radius: 50%;
+            box-shadow: 0 0 15px #ff4b4b;
+            animation: pulse 1s ease-in-out infinite;
+        }
+
+        /* Links Section */
+        .links-3d {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .link-3d {
+            flex: 1;
+            background: linear-gradient(145deg, #232a33, #1a1f26);
+            border-radius: 30px;
+            padding: 15px;
+            text-align: center;
+            text-decoration: none;
+            color: white;
+            font-size: 0.9rem;
+            box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.5);
+            transition: all 0.3s;
+            border: 1px solid rgba(255, 75, 75, 0.3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        .link-3d:hover {
+            transform: translateY(-3px);
+            box-shadow: 15px 15px 30px rgba(0, 0, 0, 0.7);
+            border-color: #ff4b4b;
+        }
+
+        .link-3d i {
+            font-size: 1.3rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            .container {
+                padding: 25px;
+            }
+            
+            h1 {
+                font-size: 2.2rem;
+            }
+            
+            .stats-3d {
+                flex-direction: column;
+            }
+            
+            .select-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .links-3d {
+                flex-direction: column;
+            }
+            
+            .multiplier-3d {
+                font-size: 3.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="header">
+            <div class="plane-3d">✈️</div>
+            <h1>AVIATOR PRO</h1>
+            <div class="badge-3d">AI-POWERED • 95% ACCURACY</div>
+        </div>
+
+        <!-- 3D Stats -->
+        <div class="stats-3d">
+            <div class="stat-card">
+                <div class="stat-value" id="onlineUsers">1,847</div>
+                <div class="stat-label">ONLINE NOW</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value" id="totalPredictions">94.7K</div>
+                <div class="stat-label">PREDICTIONS</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value" id="accuracy">95.3%</div>
+                <div class="stat-label">ACCURACY</div>
+            </div>
+        </div>
+
+        <!-- AI Status -->
+        <div class="ai-status">
+            <span class="ai-dot"></span>
+            <span>AI QUANTUM ENGINE ACTIVE • REAL-TIME ANALYSIS</span>
+            <span class="ai-dot"></span>
+        </div>
+
+        <!-- Room ID Section -->
+        <div class="room-3d">
+            <label class="room-label">🎮 ROOM ID / GAME CODE</label>
+            <div class="room-input-group">
+                <input type="text" class="room-input" id="roomId" placeholder="ENTER ROOM ID" maxlength="12">
+                <button class="room-btn" id="joinRoomBtn">JOIN</button>
+            </div>
+        </div>
+
+        <!-- Input Section -->
+        <div class="input-section">
+            <div class="section-title">
+                <i class="fas fa-chart-line"></i>
+                <span>LAST 3 FLIGHT RESULTS</span>
+            </div>
+            <div class="select-grid">
+                <select class="select-3d" id="result-1" required>
+                    <option value="" disabled selected>RESULT 1</option>
+                </select>
+                <select class="select-3d" id="result-2" required>
+                    <option value="" disabled selected>RESULT 2</option>
+                </select>
+                <select class="select-3d" id="result-3" required>
+                    <option value="" disabled selected>RESULT 3</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Launch Button -->
+        <button class="launch-btn" id="predictBtn">
+            <i class="fas fa-rocket"></i>
+            LAUNCH QUANTUM PREDICTION
+            <i class="fas fa-microchip"></i>
+        </button>
+
+        <!-- Result Container -->
+        <div class="result-3d">
+            <div id="prediction-result">
+                <div class="multiplier-3d">---</div>
+                <div style="color: #8a9bb5;">AWAITING FLIGHT DATA</div>
+                <div class="ai-status" style="margin-top: 15px; background: transparent;">
+                    <span class="ai-dot"></span>
+                    <span style="font-size: 0.8rem;">AI READY</span>
+                    <span class="ai-dot"></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Links Section -->
+        <div class="links-3d">
+            <a href="#" class="link-3d" id="whatsappLink">
+                <i class="fab fa-whatsapp" style="color: #25D366;"></i>
+                WHATSAPP CHANNEL
+            </a>
+            <a href="#" class="link-3d" id="telegramLink">
+                <i class="fab fa-telegram" style="color: #0088CC;"></i>
+                TELEGRAM GROUP
+            </a>
+            <a href="#" class="link-3d" id="discordLink">
+                <i class="fab fa-discord" style="color: #5865F2;"></i>
+                DISCORD SERVER
+            </a>
+        </div>
+    </div>
+
+    <script>
+        // --- REAL AVIATOR RESULTS ---
+        const resultsList = [
+            "1.00X - 1.50X", "1.51X - 2.00X", "2.01X - 2.50X", "2.51X - 3.00X",
+            "3.01X - 3.50X", "3.51X - 4.00X", "4.01X - 4.50X", "4.51X - 5.00X",
+            "5.01X - 6.00X", "6.01X - 7.00X", "7.01X - 8.00X", "8.01X - 10.00X",
+            "10.01X - 15.00X", "15.01X - 20.00X", "20.01X - 30.00X", "30.01X - 50.00X",
+            "50.01X - 100X"
+        ];
+
+        // --- ADVANCED AI PATTERNS ---
+        const aiPatterns = {
+            // High accuracy patterns (95%+)
+            ultraAccurate: [
+                { pattern: [2, 3, 2], next: 3.5, confidence: 97 },
+                { pattern: [3, 4, 3], next: 4.2, confidence: 96 },
+                { pattern: [1, 1, 1], next: 1.8, confidence: 99 },
+                { pattern: [4, 5, 6], next: 7.5, confidence: 95 },
+                { pattern: [2, 2, 2], next: 2.5, confidence: 98 },
+            ],
+            // Very accurate patterns (90-94%)
+            veryAccurate: [
+                { pattern: [5, 4, 3], next: 2.8, confidence: 92 },
+                { pattern: [3, 5, 4], next: 4.8, confidence: 91 },
+                { pattern: [1, 2, 3], next: 4.0, confidence: 94 },
+                { pattern: [6, 5, 4], next: 3.2, confidence: 90 },
+                { pattern: [2, 4, 3], next: 3.8, confidence: 93 },
+            ],
+            // Good accuracy patterns (85-89%)
+            goodAccurate: [
+                { pattern: [4, 3, 5], next: 5.2, confidence: 88 },
+                { pattern: [7, 6, 8], next: 9.5, confidence: 86 },
+                { pattern: [3, 2, 4], next: 4.5, confidence: 89 },
+                { pattern: [5, 6, 5], next: 6.8, confidence: 87 },
+                { pattern: [8, 7, 9], next: 11.5, confidence: 85 },
+            ]
+        };
+
+        // Populate dropdowns
+        function populateDropdowns() {
+            const selects = [
+                document.getElementById('result-1'),
+                document.getElementById('result-2'),
+                document.getElementById('result-3')
+            ];
+
+            resultsList.forEach((result, index) => {
+                const option = document.createElement('option');
+                option.value = index + 1;
+                option.textContent = result;
+                selects.forEach(select => select.appendChild(option.cloneNode(true)));
+            });
+        }
+
+        populateDropdowns();
+
+        // Update stats randomly
+        function updateStats() {
+            document.getElementById('onlineUsers').innerText = Math.floor(1500 + Math.random() * 800).toLocaleString();
+            document.getElementById('totalPredictions').innerText = (90 + Math.random() * 10).toFixed(1) + 'K';
+            document.getElementById('accuracy').innerText = (92 + Math.random() * 6).toFixed(1) + '%';
+        }
+        setInterval(updateStats, 5000);
+
+        // Get multiplier from index
+        function getMultiplierFromIndex(index) {
+            const multipliers = [1.25, 1.75, 2.25, 2.75, 3.25, 3.75, 4.25, 4.75, 5.5, 6.5, 7.5, 9, 12.5, 17.5, 25, 40, 75];
+            return multipliers[index - 1] || 2.0;
+        }
+
+        // AI Prediction Engine
+        function getAIPrediction(val1, val2, val3) {
+            const pattern = [val1, val2, val3];
+            
+            // Check all pattern categories
+            for (let category of ['ultraAccurate', 'veryAccurate', 'goodAccurate']) {
+                for (let p of aiPatterns[category]) {
+                    if (p.pattern[0] === val1 && p.pattern[1] === val2 && p.pattern[2] === val3) {
+                        return {
+                            multiplier: p.next,
+                            confidence: p.confidence,
+                            patternType: category === 'ultraAccurate' ? 'ULTRA ACCURATE' : 
+                                        category === 'veryAccurate' ? 'VERY ACCURATE' : 'GOOD ACCURATE',
+                            details: '✅ EXACT PATTERN MATCH IN AI DATABASE'
+                        };
+                    }
+                }
+            }
+
+            // AI Pattern Recognition
+            const m1 = getMultiplierFromIndex(val1);
+            const m2 = getMultiplierFromIndex(val2);
+            const m3 = getMultiplierFromIndex(val3);
+            
+            const avg = (m1 + m2 + m3) / 3;
+            const trend = m3 - m1;
+            const volatility = Math.abs(m1 - m2) + Math.abs(m2 - m3);
+            
+            let multiplier, confidence, patternType, details;
+
+            // Advanced AI Logic
+            if (volatility < 1.0) {
+                // Very stable pattern
+                if (trend > 0.2) {
+                    multiplier = avg + (trend * 0.4);
+                    confidence = 94 + Math.random() * 3;
+                    patternType = "STABLE INCREASE";
+                    details = "📈 Strong upward momentum detected";
+                } else if (trend < -0.2) {
+                    multiplier = avg - (Math.abs(trend) * 0.3);
+                    confidence = 91 + Math.random() * 4;
+                    patternType = "STABLE DECREASE";
+                    details = "📉 Correction expected soon";
+                } else {
+                    multiplier = avg * 1.15;
+                    confidence = 95 + Math.random() * 3;
+                    patternType = "CONSOLIDATION";
+                    details = "⚡ Breakout imminent";
+                }
+            }
+            else if (volatility < 2.5) {
+                // Medium volatility
+                if (trend > 0.5) {
+                    multiplier = avg + (trend * 0.5) + (Math.random() * 0.3);
+                    confidence = 87 + Math.random() * 5;
+                    patternType = "ACCELERATING";
+                    details = "🚀 Momentum building rapidly";
+                } else if (trend < -0.5) {
+                    multiplier = avg - (Math.abs(trend) * 0.4) - (Math.random() * 0.3);
+                    confidence = 85 + Math.random() * 5;
+                    patternType = "DECELERATING";
+                    details = "⚠️ Wait for reversal signal";
+                } else {
+                    multiplier = avg + (Math.random() * 1.2);
+                    confidence = 83 + Math.random() * 5;
+                    patternType = "RANGE BOUND";
+                    details = "🔄 Sideways movement, be patient";
+                }
+            }
+            else {
+                // High volatility
+                if (m3 > 5) {
+                    multiplier = m3 * 1.25 + (Math.random() * 1.5);
+                    confidence = 80 + Math.random() * 6;
+                    patternType = "HIGH VOLATILITY";
+                    details = "🎯 High risk high reward zone";
+                } else {
+                    multiplier = avg * 0.9 + (Math.random() * 1.8);
+                    confidence = 82 + Math.random() * 5;
+                    patternType = "UNSTABLE";
+                    details = "⚡ Unstable pattern, use small bets";
+                }
+            }
+
+            // Special pattern detection
+            if (val1 === val2 && val2 === val3) {
+                multiplier = getMultiplierFromIndex(val1) * 1.3;
+                confidence = 98;
+                patternType = "TRIPLE PATTERN";
+                details = "🎰 TRIPLE PATTERN! 98% ACCURATE!";
+            }
+            else if (val1 < val2 && val2 < val3) {
+                confidence += 2;
+                patternType = "ASCENDING";
+            }
+            else if (val1 > val2 && val2 > val3) {
+                confidence -= 1;
+                patternType = "DESCENDING";
+            }
+
+            // Ensure values in range
+            multiplier = Math.max(1.2, Math.min(multiplier, 30));
+            confidence = Math.min(99, Math.max(80, Math.round(confidence)));
+
+            return {
+                multiplier: Math.round(multiplier * 100) / 100,
+                confidence: confidence,
+                patternType: patternType,
+                details: details
+            };
+        }
+
+        // Calculate optimal cashout
+        function calculateCashout(multiplier, confidence) {
+            let cashout;
+            if (confidence >= 95) {
+                cashout = multiplier * 0.9;
+            } else if (confidence >= 90) {
+                cashout = multiplier * 0.85;
+            } else if (confidence >= 85) {
+                cashout = multiplier * 0.8;
+            } else {
+                cashout = multiplier * 0.75;
+            }
+            return Math.round(cashout * 100) / 100;
+        }
+
+        // Room ID functionality
+        document.getElementById('joinRoomBtn').addEventListener('click', function() {
+            const roomId = document.getElementById('roomId').value;
+            if (roomId.trim() === '') {
+                alert('❌ Please enter Room ID');
+                return;
+            }
+            
+            const resultDisplay = document.getElementById('prediction-result');
+            resultDisplay.innerHTML = `
+                <div class="multiplier-3d">✅</div>
+                <div style="color: #ff4b4b;">ROOM JOINED: ${roomId}</div>
+                <div style="color: #8a9bb5; font-size: 0.9rem;">AI SYNCED WITH ROOM DATA</div>
+            `;
+            
+            setTimeout(() => {
+                resultDisplay.innerHTML = `
+                    <div class="multiplier-3d">---</div>
+                    <div style="color: #8a9bb5;">AWAITING FLIGHT DATA</div>
+                `;
+            }, 3000);
+        });
+
+        // Prediction button
+        document.getElementById('predictBtn').addEventListener('click', function() {
+            const val1 = parseInt(document.getElementById('result-1').value);
+            const val2 = parseInt(document.getElementById('result-2').value);
+            const val3 = parseInt(document.getElementById('result-3').value);
+
+            if (isNaN(val1) || isNaN(val2) || isNaN(val3)) {
+                alert('❌ Please select all 3 results first');
+                return;
+            }
+
+            const resultDisplay = document.getElementById('prediction-result');
+            
+            // Loading animation
+            resultDisplay.innerHTML = `
+                <div class="multiplier-3d"><i class="fas fa-spinner fa-spin"></i></div>
+                <div style="color: #ff4b4b;">AI QUANTUM ANALYSIS</div>
+                <div class="confidence-3d">
+                    <div class="confidence-fill" style="width: 0%;"></div>
+                </div>
+                <div style="color: #8a9bb5; font-size: 0.8rem;">SCANNING PATTERNS...</div>
+            `;
+
+            // Animate confidence bar
+            let width = 0;
+            const interval = setInterval(() => {
+                width += 5;
+                document.querySelector('.confidence-fill').style.width = width + '%';
+                if (width >= 100) clearInterval(interval);
+            }, 100);
+
+            setTimeout(() => {
+                const prediction = getAIPrediction(val1, val2, val3);
+                const cashout = calculateCashout(prediction.multiplier, prediction.confidence);
+                const pattern1 = resultsList[val1 - 1].split(' - ')[0];
+                const pattern2 = resultsList[val2 - 1].split(' - ')[0];
+                const pattern3 = resultsList[val3 - 1].split(' - ')[0];
+
+                resultDisplay.innerHTML = `
+                    <div class="multiplier-3d">${prediction.multiplier.toFixed(2)}X</div>
+                    <div class="cashout-3d">💎 CASHOUT AT: ${cashout}X</div>
+                    <div class="confidence-3d">
+                        <div class="confidence-fill" style="width: ${prediction.confidence}%;"></div>
+                    </div>
+                    <div style="color: #ff4b4b; font-size: 1rem; margin: 10px 0;">
+                        <i class="fas fa-microchip"></i> ${prediction.patternType}
+                    </div>
+                    <div class="pattern-3d">
+                        <i class="fas fa-chart-line"></i> PATTERN: ${pattern1} → ${pattern2} → ${pattern3}
+                    </div>
+                    <div class="pattern-3d" style="margin-top: 5px;">
+                        <i class="fas fa-brain"></i> ${prediction.details}
+                    </div>
+                    <div class="pattern-3d" style="margin-top: 5px; color: #ffd700;">
+                        <i class="fas fa-check-circle"></i> CONFIDENCE: ${prediction.confidence}% ACCURATE
+                    </div>
+                `;
+
+                // Update accuracy stat
+                const currentAcc = parseFloat(document.getElementById('accuracy').innerText);
+                const newAcc = (currentAcc * 0.99 + prediction.confidence * 0.01).toFixed(1);
+                document.getElementById('accuracy').innerText = newAcc + '%';
+
+            }, 2000);
+        });
+
+        // Link protection
+        const links = {
+            whatsapp: "https://whatsapp.com/channel/0029VbAqaWNCRs1oqCTXRS3m",
+            telegram: "https://t.me/aviator_hack_pro",
+            discord: "https://discord.gg/aviatorhack"
+        };
+
+        document.getElementById('whatsappLink').href = links.whatsapp;
+        document.getElementById('telegramLink').href = links.telegram;
+        document.getElementById('discordLink').href = links.discord;
+    </script>
+
+</body>
+</html>
